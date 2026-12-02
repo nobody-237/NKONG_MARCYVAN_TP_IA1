@@ -1,0 +1,267 @@
+{
+  "date_entrainement": "2026-11-23 15:56",
+  "taille_test": 154,
+  "cible": {
+    "nom": "Outcome",
+    "classes": {
+      "0": "Non diabétique",
+      "1": "Diabétique"
+    }
+  },
+  "variables": [
+    {
+      "nom": "Pregnancies",
+      "libelle": "Nombre de grossesses",
+      "unite": "",
+      "type": "int",
+      "min": 0,
+      "max": 17,
+      "defaut": 3
+    },
+    {
+      "nom": "Glucose",
+      "libelle": "Glucose plasmatique (2 h, test oral)",
+      "unite": "mg/dL",
+      "type": "int",
+      "min": 0,
+      "max": 199,
+      "defaut": 117
+    },
+    {
+      "nom": "BloodPressure",
+      "libelle": "Pression diastolique",
+      "unite": "mm Hg",
+      "type": "int",
+      "min": 0,
+      "max": 122,
+      "defaut": 72
+    },
+    {
+      "nom": "SkinThickness",
+      "libelle": "Épaisseur du pli cutané (triceps)",
+      "unite": "mm",
+      "type": "int",
+      "min": 0,
+      "max": 99,
+      "defaut": 23
+    },
+    {
+      "nom": "Insulin",
+      "libelle": "Insuline sérique (2 h)",
+      "unite": "µU/mL",
+      "type": "int",
+      "min": 0,
+      "max": 846,
+      "defaut": 30
+    },
+    {
+      "nom": "BMI",
+      "libelle": "Indice de masse corporelle (IMC)",
+      "unite": "kg/m²",
+      "type": "float",
+      "min": 0.0,
+      "max": 67.1,
+      "defaut": 32.0
+    },
+    {
+      "nom": "DiabetesPedigreeFunction",
+      "libelle": "Fonction pédigrée du diabète",
+      "unite": "",
+      "type": "float",
+      "min": 0.078,
+      "max": 2.42,
+      "defaut": 0.372
+    },
+    {
+      "nom": "Age",
+      "libelle": "Âge",
+      "unite": "ans",
+      "type": "int",
+      "min": 21,
+      "max": 81,
+      "defaut": 29
+    }
+  ],
+  "modeles": [
+    {
+      "critere": "accuracy",
+      "rang": 1,
+      "nom": "AdaBoost",
+      "fichier": "models/accuracy/1_adaboost.pkl",
+      "metriques": {
+        "Accuracy": 0.7792,
+        "Precision": 0.7,
+        "Recall": 0.6481,
+        "F1": 0.6731
+      },
+      "matrice_confusion": {
+        "TN": 85,
+        "FP": 15,
+        "FN": 19,
+        "TP": 35
+      }
+    },
+    {
+      "critere": "accuracy",
+      "rang": 2,
+      "nom": "Random Forest",
+      "fichier": "models/accuracy/2_random_forest.pkl",
+      "metriques": {
+        "Accuracy": 0.7597,
+        "Precision": 0.6809,
+        "Recall": 0.5926,
+        "F1": 0.6337
+      },
+      "matrice_confusion": {
+        "TN": 85,
+        "FP": 15,
+        "FN": 22,
+        "TP": 32
+      }
+    },
+    {
+      "critere": "accuracy",
+      "rang": 3,
+      "nom": "Hist Gradient Boosting",
+      "fichier": "models/accuracy/3_hist_gradient_boosting.pkl",
+      "metriques": {
+        "Accuracy": 0.7597,
+        "Precision": 0.6809,
+        "Recall": 0.5926,
+        "F1": 0.6337
+      },
+      "matrice_confusion": {
+        "TN": 85,
+        "FP": 15,
+        "FN": 22,
+        "TP": 32
+      }
+    },
+    {
+      "critere": "accuracy",
+      "rang": 4,
+      "nom": "Gradient Boosting",
+      "fichier": "models/accuracy/4_gradient_boosting.pkl",
+      "metriques": {
+        "Accuracy": 0.7532,
+        "Precision": 0.6667,
+        "Recall": 0.5926,
+        "F1": 0.6275
+      },
+      "matrice_confusion": {
+        "TN": 84,
+        "FP": 16,
+        "FN": 22,
+        "TP": 32
+      }
+    },
+    {
+      "critere": "accuracy",
+      "rang": 5,
+      "nom": "Bagging",
+      "fichier": "models/accuracy/5_bagging.pkl",
+      "metriques": {
+        "Accuracy": 0.7532,
+        "Precision": 0.7,
+        "Recall": 0.5185,
+        "F1": 0.5957
+      },
+      "matrice_confusion": {
+        "TN": 88,
+        "FP": 12,
+        "FN": 26,
+        "TP": 28
+      }
+    },
+    {
+      "critere": "recall",
+      "rang": 1,
+      "nom": "AdaBoost",
+      "fichier": "models/recall/1_adaboost.pkl",
+      "metriques": {
+        "Accuracy": 0.7792,
+        "Precision": 0.7,
+        "Recall": 0.6481,
+        "F1": 0.6731
+      },
+      "matrice_confusion": {
+        "TN": 85,
+        "FP": 15,
+        "FN": 19,
+        "TP": 35
+      }
+    },
+    {
+      "critere": "recall",
+      "rang": 2,
+      "nom": "Gaussian Naive Bayes",
+      "fichier": "models/recall/2_gaussian_naive_bayes.pkl",
+      "metriques": {
+        "Accuracy": 0.7078,
+        "Precision": 0.5738,
+        "Recall": 0.6481,
+        "F1": 0.6087
+      },
+      "matrice_confusion": {
+        "TN": 74,
+        "FP": 26,
+        "FN": 19,
+        "TP": 35
+      }
+    },
+    {
+      "critere": "recall",
+      "rang": 3,
+      "nom": "Random Forest",
+      "fichier": "models/recall/3_random_forest.pkl",
+      "metriques": {
+        "Accuracy": 0.7597,
+        "Precision": 0.6809,
+        "Recall": 0.5926,
+        "F1": 0.6337
+      },
+      "matrice_confusion": {
+        "TN": 85,
+        "FP": 15,
+        "FN": 22,
+        "TP": 32
+      }
+    },
+    {
+      "critere": "recall",
+      "rang": 4,
+      "nom": "Hist Gradient Boosting",
+      "fichier": "models/recall/4_hist_gradient_boosting.pkl",
+      "metriques": {
+        "Accuracy": 0.7597,
+        "Precision": 0.6809,
+        "Recall": 0.5926,
+        "F1": 0.6337
+      },
+      "matrice_confusion": {
+        "TN": 85,
+        "FP": 15,
+        "FN": 22,
+        "TP": 32
+      }
+    },
+    {
+      "critere": "recall",
+      "rang": 5,
+      "nom": "Gradient Boosting",
+      "fichier": "models/recall/5_gradient_boosting.pkl",
+      "metriques": {
+        "Accuracy": 0.7532,
+        "Precision": 0.6667,
+        "Recall": 0.5926,
+        "F1": 0.6275
+      },
+      "matrice_confusion": {
+        "TN": 84,
+        "FP": 16,
+        "FN": 22,
+        "TP": 32
+      }
+    }
+  ]
+}
